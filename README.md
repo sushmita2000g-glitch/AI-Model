@@ -27,9 +27,6 @@ Example:
 
 User: I want to learn Machine Learning
 
-AI: Provides a structured learning roadmap and guidan
-User: I want to learn Machine Learning
-
 AI: Provides a structured learning roadmap and guidance related to Machine Learning.
 
 Future Improvements:
